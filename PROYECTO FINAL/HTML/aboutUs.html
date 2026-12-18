@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAW ZINE - Dancing Beyond Control</title>
+  
+  <meta name="description" content="RAW ZINE - Independent magazine about free parties, music, and underground culture.">
+  <meta property="og:title" content="RAW ZINE">
+  <meta property="og:description" content="Freedom, community, and self-expression through sound.">
+  <meta property="og:image" content="assets/img/og-cover.jpg">
+  
+  <link rel="icon" href="../ASSETS/" type="image/x-icon">
+  <link rel="preload" href="../ASSETS/monomaniac.woff2/MonomaniacOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../ASSETS/inter.woff2/Inter28pt-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../global.css">
+  <link rel="stylesheet" href="../CSS/aboutUs.css">
+  <script defer src="../JS/hamburger_menu.js"></script>
+  <script defer src="../JS/lightbox.js"></script>
+  <script defer src="../JS/europe_map.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/d3-array@3"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/d3-geo@3"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+</head>
+<body>
+
+  <header class="header">
+    <a href="../index.html" class="header__logo">RAW<br>ZINE</a>
+
+    <nav class="header__nav">
+      <ul class="nav__list">
+        <li class="nav__item"><a href="../index.html" class="nav__link">Homepage</a></li>
+        <li class="nav__item"><a href="../HTML/gallery.html" class="nav__link">Gallery</a></li>
+        <li class="nav__item"><a href="../HTML/studio.html" class="nav__link">Studio</a></li>
+        <li class="nav__item"><a href="../HTML/aboutUs.html" class="nav__link">About Us</a></li>
+      </ul>
+    </nav>
+
+    <button type="button" class="header__menu" aria-label="Apri menu di navigazione" aria-expanded="false">
+      <span class="header__line"></span>
+      <span class="header__line"></span>
+      <span class="header__line"></span>
+    </button>
+
+    <nav class="nav-overlay">
+      <ul class="nav-overlay__list">
+        <li><a href="../index.html" class="nav-overlay__link">Homepage</a></li>
+        <li><a href="../HTML/gallery.html" class="nav-overlay__link">Gallery</a></li>
+        <li><a href="../HTML/studio.html" class="nav-overlay__link">Studio</a></li>
+        <li><a href="../HTML/aboutUs.html" class="nav-overlay__link">About Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="main-content main-content--about">
+    
+  <div class="about-hero">
+  <div class="about-hero__bounce-x">
+    <h1 class="about-hero__title">RAW ZINE</h1>
+  </div>
+</div>
+
+  <section class="values-bar">
+  <div class="values-bar__container">
+
+    <a href="#value-1" class="value-card">
+      <span class="value-card__icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+        <path d="M24.9322 7.60626C18.4833 7.60626 13.2551 12.8344 13.2551 19.2833C13.2551 28.4271 22.176 39.4531 24.5041 42.1479C24.5711 42.2253 24.6539 42.2874 24.747 42.33C24.8401 42.3725 24.9413 42.3946 25.0437 42.3946C25.146 42.3946 25.2472 42.3725 25.3403 42.33C25.4334 42.2874 25.5163 42.2253 25.5833 42.1479C27.8583 39.4708 36.6093 28.4281 36.6093 19.2833C36.6093 12.8344 31.3812 7.60626 24.9322 7.60626ZM24.9322 23.6636C24.0678 23.6652 23.2223 23.4105 22.5026 22.9316C21.7829 22.4528 21.2214 21.7713 20.8891 20.9733C20.5567 20.1753 20.4684 19.2967 20.6353 18.4486C20.8023 17.6004 21.217 16.8208 21.827 16.2083C22.437 15.5959 23.2149 15.178 24.0624 15.0076C24.9098 14.8373 25.7888 14.922 26.5881 15.2511C27.3874 15.5803 28.0712 16.139 28.553 16.8567C29.0347 17.5745 29.2929 18.4189 29.2947 19.2833V19.2917C29.2942 20.4485 28.8344 21.5578 28.0164 22.3758C27.1983 23.1938 26.089 23.6536 24.9322 23.6542V23.6636Z" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        <path d="M5.10208 25.925H11.8552M13.3823 21.2396H2.46875C7.48958 30.1573 4.98438 30.4156 14.4469 30.4156L17.799 36.2219H19.976M44.8979 25.925H38.1448M36.6177 21.2396H47.5313C42.5104 30.1573 45.0156 30.4156 35.5531 30.4156L32.201 36.2219H30.024" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        </svg>
+      </span>
+      <span class="value-card__text">SELECTED NETWORK</span>
+    </a>
+
+    <a href="#value-2" class="value-card">
+      <span class="value-card__icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+        <path d="M41.1459 16.1458H31.7709C31.2184 16.1458 30.6885 15.9263 30.2978 15.5356C29.9071 15.1449 29.6876 14.615 29.6876 14.0625V4.6875M29.6876 4.6875L41.1459 16.1458V41.1458C41.1459 42.2509 40.7069 43.3107 39.9255 44.0921C39.1441 44.8735 38.0843 45.3125 36.9792 45.3125H13.0209C11.9158 45.3125 10.856 44.8735 10.0746 44.0921C9.29323 43.3107 8.85425 42.2509 8.85425 41.1458V8.85417C8.85425 7.7491 9.29323 6.68929 10.0746 5.90789C10.856 5.12649 11.9158 4.6875 13.0209 4.6875H29.6876Z" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        <path d="M30.0229 29.424C30.0229 36.0399 27.774 41.4031 25 41.4031C22.2259 41.4031 19.9771 36.0399 19.9771 29.424C19.9771 22.808 22.2259 17.4448 25 17.4448C27.774 17.4448 30.0229 22.808 30.0229 29.424Z" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        <path d="M35.3742 23.4344C36.7613 25.8368 33.241 30.466 27.5114 33.7739C21.7819 37.0819 16.0128 37.816 14.6257 35.4135C13.2387 33.0111 16.759 28.3819 22.4885 25.074C28.2181 21.766 33.9872 21.0319 35.3742 23.4344Z" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        <path d="M27.5114 25.074C33.241 28.382 36.7613 33.0111 35.3742 35.4136C33.9872 37.816 28.2181 37.0819 22.4885 33.7739C16.759 30.466 13.2387 25.8368 14.6257 23.4344C16.0128 21.032 21.7819 21.766 27.5114 25.074Z" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        </svg>
+      </span>
+      <span class="value-card__text">RESEARCH</span>
+    </a>
+
+    <a href="#value-3" class="value-card">
+      <span class="value-card__icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+        <path d="M39.0938 17.1875H42.7084C43.573 17.1875 44.2709 17.8844 44.2709 18.75V34.8958C44.2709 38.3583 41.4834 41.1458 38.0209 41.1458H11.9792C8.51675 41.1458 5.72925 38.3583 5.72925 34.8958V18.75C5.72925 17.8844 6.42612 17.1875 7.29175 17.1875H10.9063" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        <path d="M25 17.1875L36.6146 9.15208C36.8477 8.98317 37.123 8.88197 37.4101 8.85964C37.6971 8.83731 37.9848 8.89473 38.2412 9.02555C38.4977 9.15638 38.713 9.35552 38.8635 9.601C39.0139 9.84648 39.0936 10.1288 39.0938 10.4167V28.2677C39.0937 29.3648 38.8049 30.4425 38.2564 31.3926C37.7078 32.3427 36.9188 33.1317 35.9688 33.6802L25 41.1458L14.0313 33.6802C13.0812 33.1317 12.2922 32.3427 11.7436 31.3926C11.1951 30.4425 10.9063 29.3648 10.9062 28.2677V10.4167C10.9061 10.1284 10.9857 9.84573 11.1363 9.5999C11.2868 9.35408 11.5024 9.15469 11.7592 9.0238C12.0161 8.89291 12.3041 8.83561 12.5915 8.85825C12.8788 8.88089 13.1543 8.98258 13.3875 9.15208L25 17.1875ZM25 41.1458V17.1875" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        </svg>
+      </span>
+      <span class="value-card__text">AUTO PRODUCTION</span>
+    </a>
+
+    <a href="#value-4" class="value-card">
+      <span class="value-card__icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+        <path d="M42.7083 25C42.7083 15.2198 34.7801 7.29168 24.9999 7.29168C15.2197 7.29168 7.29159 15.2198 7.29159 25C7.29159 34.7802 15.2197 42.7083 24.9999 42.7083C34.7801 42.7083 42.7083 34.7802 42.7083 25ZM44.7916 25C44.7916 35.9302 35.9301 44.7917 24.9999 44.7917C14.0697 44.7917 5.20825 35.9302 5.20825 25C5.20825 14.0698 14.0697 5.20834 24.9999 5.20834C35.9301 5.20834 44.7916 14.0698 44.7916 25Z" fill="#C1C5AE"/>
+        <path d="M38.9947 37.5208L37.5218 38.9948L11.0051 12.4771L12.478 11.0052L38.9947 37.5208Z" fill="#C1C5AE"/>
+        </svg>
+      </span>
+      <span class="value-card__text">AGAINST DISCRIMINATION</span>
+    </a>
+
+    <a href="#value-5" class="value-card">
+      <span class="value-card__icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+        <path d="M17.396 16.0125C17.396 14.9548 17.7097 13.9208 18.2973 13.0414C18.885 12.1619 19.7202 11.4764 20.6974 11.0717C21.6746 10.6669 22.7499 10.561 23.7873 10.7673C24.8247 10.9737 25.7776 11.483 26.5255 12.231C27.2734 12.9789 27.7828 13.9318 27.9891 14.9692C28.1955 16.0066 28.0895 17.0819 27.6848 18.0591C27.28 19.0363 26.5945 19.8715 25.7151 20.4591C24.8356 21.0468 23.8017 21.3604 22.7439 21.3604V27.3375C28.9992 27.3375 34.0689 22.2667 34.0689 16.0125C34.0689 9.75833 29.0002 4.6875 22.7439 4.6875C16.4877 4.6875 11.4189 9.75833 11.4189 16.0125H17.396Z" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        <path d="M26.5457 38.7708C25.353 39.3162 24.0572 39.5993 22.7457 39.601C21.5474 39.6021 20.3606 39.3669 19.2532 38.9088C18.1459 38.4508 17.1398 37.7788 16.2924 36.9314C15.4451 36.0841 14.7731 35.0779 14.315 33.9706C13.8569 32.8633 13.6217 31.6765 13.6228 30.4781C13.6225 29.28 13.8583 28.0936 14.3167 26.9866C14.7751 25.8796 15.4471 24.8738 16.2942 24.0266C17.1414 23.1794 18.1473 22.5075 19.2542 22.0491C20.3612 21.5907 21.5476 21.3549 22.7457 21.3552V16.0073C14.7562 16.0073 8.2749 22.4865 8.2749 30.4781C8.2749 38.4802 14.7562 44.949 22.7457 44.949C25.5377 44.9531 28.2705 44.1442 30.6103 42.6208M30.7239 34.8948C31.4762 33.5444 31.8707 32.024 31.8697 30.4781V29.4708H40.0364V35.1333H36.4364C36.0152 36.3758 35.4223 37.5531 34.6749 38.6312" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        <path d="M22.7457 39.601V44.949M33.4509 45.3125H41.7249L22.7436 27.3375H14.4707L33.4509 45.3125Z" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" stroke="#C1C5AE"/>
+        </svg>
+      </span>
+      <span class="value-card__text">CULTURAL PURPOSES</span>
+    </a>
+  </div>
+</section>
+
+<div id="value-1" class="lightbox">
+  <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
+  <article class="lightbox__content">
+    <div class="lightbox__info">
+      <h2 class="lightbox__title">SELECTED NETWORK</h2>
+      <p class="lightbox__text">
+        RAW ZINE thrives on a carefully curated international network of independent artists, writers, photographers, and underground collectives. 
+        Rather than relying on mainstream circuits, we connect emerging voices and grassroots spaces across borders to foster genuine creative exchange and cross-disciplinary collaboration.
+        By uniting creators who share a commitment to authenticity and radical expression, this collective ecosystem allows raw, unfiltered stories to travel and resonate globally while staying true to their local roots.
+    </div>
+  </article>
+</div>
+
+<div id="value-2" class="lightbox">
+  <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
+  <article class="lightbox__content">
+    <div class="lightbox__info">
+      <h2 class="lightbox__title">RESEARCH</h2>
+      <p class="lightbox__text">
+        At RAW ZINE, research is the backbone of every story, transforming raw curiosity into rigorous cultural journalism and critical inquiry. 
+        We look beyond fleeting headlines and algorithmic trends to dig through forgotten archives, independent publications, and grassroots movements.
+         By combining historical context with direct field observation, we ensure that every essay, interview, and visual project offers genuine depth, verifiable accuracy, and a fresh perspective on underground culture.
+    </div>
+  </article>
+</div>
+
+<div id="value-3" class="lightbox">
+  <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
+  <article class="lightbox__content">
+    <div class="lightbox__info">
+      <h2 class="lightbox__title">AUTO PRODUCTION</h2>
+      <p class="lightbox__text">
+        Rooted in a genuine DIY ethos, RAW ZINE embraces self-production as an essential act of creative autonomy and editorial freedom.
+         By independently managing every stage of creation—from writing, photography, and layout design to printing and distribution—we remain completely free from commercial pressures and corporate gatekeepers. 
+         This hands-on approach empowers creators to take bold aesthetic risks, experiment with raw formats, and maintain total integrity over their artistic vision from initial concept to finished page.
+      </p>
+    </div>
+  </article>
+</div>
+
+<div id="value-4" class="lightbox">
+  <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
+  <article class="lightbox__content">
+    <div class="lightbox__info">
+      <h2 class="lightbox__title">AGAINST DISCRIMINATION</h2>
+      <p class="lightbox__text">
+        RAW ZINE stands firmly against all forms of discrimination, prejudice, and social exclusion, cultivating an editorial space rooted in mutual respect and radical inclusivity. 
+        We actively amplify underrepresented voices across lines of race, gender, sexual orientation, class, and background, rejecting any narrative or practice that undermines human dignity. 
+        By ensuring equal access and representation both behind the scenes and on the page, we commit to building a safe, open cultural platform where diverse perspectives can coexist and thrive without barriers.
+      </p>
+    </div>
+  </article>
+</div>
+
+<div id="value-5" class="lightbox">
+  <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
+  <article class="lightbox__content">
+    <div class="lightbox__info">
+      <h2 class="lightbox__title">CULTURAL PURPOSES</h2>
+      <p class="lightbox__text">
+        At RAW ZINE, creativity is driven by artistic inquiry, critical dialogue, and social impact rather than commercial profit. 
+        We treat independent publishing as a living archive and an open laboratory for cultural experimentation, bridging underground scenes with broader contemporary debates. 
+        By prioritizing meaningful expression, accessibility, and community enrichment over fleeting market trends, every issue becomes a tool to preserve subcultural memory and spark genuine intellectual curiosity.
+      </p>
+    </div>
+  </article>
+</div>
+
+    <section class="about-grid">
+      
+      <article class="magazine-card">
+        <div class="magazine-card__media">
+          <img src="../IMAGES/tunnel.webp" alt="Tunnel" class="magazine-card__img" fetchpriority="high" decoding="sync">
+          <h2 class="magazine-card__title">THE MAGAZINE</h2>
+        </div>
+        <div class="magazine-card__body">
+          <p class="magazine-card__paragraph">
+            RAW Zine was founded on the belief that independent culture thrives when knowledge is shared freely, critically, and responsibly. In an age shaped by misinformation, superficial narratives, and algorithm-driven content, we affirm the essential value of research, fact-checking, and intellectual honesty.
+          </p>
+          <p class="magazine-card__paragraph">
+            Our work is rooted in curiosity, rigorous investigation, and respect for verifiable sources. We believe that every article, interview, essay, and creative contribution carries a responsibility toward truth and transparency.
+          </p>
+          <p class="magazine-card__paragraph">
+            For this reason, research and fact-checking are not merely editorial practices: they are ethical commitments. RAW Zine embraces the spirit of self-production and independent publishing. We promote creative autonomy, encourage experimental forms of expression, and support artists, writers, researchers, and cultural workers who choose to create outside commercial pressures and institutional constraints. Independence allows us to remain free, critical, and open to diverse perspectives.
+          </p>
+          <p class="magazine-card__paragraph">
+            RAW Zine stands firmly against all forms of discrimination, including racism, sexism, homophobia, transphobia, xenophobia, ableism, religious intolerance, and any practice that undermines human dignity. We are committed to building an inclusive platform where different voices, experiences, and identities are welcomed and respected.
+          </p>
+        </div>
+      </article>
+
+      <div class="about-grid__sidebar">
+        <div class="ethics-blocks">
+          <article class="info-box">
+            <h2 class="info-box__title">ROOTS</h2>
+            <p class="info-box__text">
+              RAW Zine emerged from years spent exploring overlooked stories, underground cultures, DIY communities, independent music scenes, self-managed spaces, and forms of expression that often exist beyond the attention of mainstream media. Its roots lie in a lived experience of discovering culture in small venues, photocopied publications, collective projects, forgotten archives, and conversations carried out far from commercial and institutional visibility. RAW Zine was created to document, preserve, and amplify these hidden cultural landscapes, recognizing their value as spaces of creativity, resistance, and authentic human connection.
+            </p>
+          </article>
+
+          <article class="info-box">
+            <h2 class="info-box__title">ETHICS</h2>
+            <p class="info-box__text">
+              RAW Zine is guided by an ethical commitment to inclusivity, mutual respect, and collective participation. The magazine rejects all forms of discrimination, prejudice, and exclusion, promoting a cultural environment where every individual can contribute regardless of background, identity, origin, belief, gender, or orientation. Built upon principles of self-management and self-production, RAW Zine remains independent in both its editorial vision and its methods of creation. We believe that culture should be accessible, collaborative, and free from barriers, sustained by solidarity, critical thinking, and a shared responsibility toward truth, dignity, and social equality.
+            </p>
+          </article>
+        </div>
+
+        <div class="metrics-bar">
+          <div class="metric-item">
+            <span class="metric-item__value">+ 300</span>
+            <span class="metric-item__label">ARTICLES</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-item__value">+ 2.000</span>
+            <span class="metric-item__label">AUTHORS</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-item__value">100 %</span>
+            <span class="metric-item__label">AUTOPRODUCTION</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="europe-network-section" id="europe-network" aria-label="Network europeo: Bruxelles, Madrid e Bologna">
+        <div class="europe-network-container">
+    <svg
+      id="europe-map-svg"
+      class="europe-map-svg"
+      viewBox="0 0 1000 620"
+      role="img"
+      aria-label="Mappa dell'Europa con i nodi di Bruxelles, Madrid e Bologna"
+    >
+      <defs>
+        <!-- Bagliore controllato solo per i pin e il lampo iniziale -->
+        <filter id="pin-glow" x="-40%" y="-40%" width="180%" height="180%">
+          <feGaussianBlur stdDeviation="2.2" result="blur" />
+          <feMerge>
+            <feMergeNode in="blur" />
+            <feMergeNode in="SourceGraphic" />
+          </feMerge>
+        </filter>
+
+        <!-- Forma del pin -->
+        <g id="city-pin">
+          <path
+            d="M0 -32 C-10 -32 -18 -24 -18 -13.5 C-18 -1 0 13 0 13 C0 13 18 -1 18 -13.5 C18 -24 10 -32 0 -32 Z"
+            fill="#050505"
+            stroke="#D4FF00"
+            stroke-width="2.4"
+          />
+          <circle cx="0" cy="-13.5" r="5.5" fill="#D4FF00" />
+        </g>
+      </defs>
+
+      <!-- Griglia tecnica sottile -->
+      <g class="map-grid" stroke="rgba(212, 255, 0, 0.05)" stroke-width="1">
+        <line x1="0" y1="155" x2="1000" y2="155" />
+        <line x1="0" y1="310" x2="1000" y2="310" />
+        <line x1="0" y1="465" x2="1000" y2="465" />
+        <line x1="250" y1="0" x2="250" y2="620" />
+        <line x1="500" y1="0" x2="500" y2="620" />
+        <line x1="750" y1="0" x2="750" y2="620" />
+      </g>
+
+      <!-- Contenitore dove verranno disegnati i confini reali nitidi -->
+      <g id="europe-countries-layer" class="europe-contours"></g>
+
+      <!-- Linee tratteggiate di connessione tra le 3 città -->
+      <g id="europe-links-layer" class="network-links"></g>
+
+      <!-- Pin delle 3 città con scritta sotto -->
+      <g id="europe-pins-layer" class="network-pins"></g>
+    </svg>
+  </div>
+</section>
+
+<article class="info-box">
+    <h2 class="info-box__title">PRODUCTION AND COLLABORATIONS</h2>
+      <p class="info-box__text">
+        RAW ZINE has his roots based in Italy, specially in Bologna, the heart of the project where the magazine is printed and shipped.
+        During those years we managed to collaborate with artists,workers and entrepreneurs from all around Europe.
+        In Brussels and Madrid we closed ann agreement with two different studios to produce our magazine and distribute it around the country.
+        The project is still expanding and the aim would be to cover all Europe to spread underground culture and open peoples minds.
+      </p>
+  </article>
+</main>
+
+<footer class="footer">
+  <a href="../index.html" class="footer__brand">
+    <span class="footer__logo">RAW<br>ZINE</span>
+  </a>
+
+  <div class="footer__container">
+    <div class="footer__col">
+      <h2 class="footer__title">Contatti</h2>
+      <ul class="footer__list">
+        <li><a href="mailto:info@esempio.it">info@esempio.it</a></li>
+        <li><a href="tel:+390000000000">+39 000 000 0000</a></li>
+        <li>Lun-Ven, 9:00-18:00</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h2 class="footer__title">Where</h2>
+      <address class="footer__address">
+        Via Esempio, 00<br>
+        00000 Città (XX)<br>
+        Italia
+      </address>
+    </div>
+
+    <div class="footer__col">
+      <h2 class="footer__title">Informazioni</h2>
+      <ul class="footer__list">
+        <li><a href="../HTML/aboutUs.html">Who are we?</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Terms and Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h2 class="footer__title">Follow Us</h2>
+      <ul class="footer__list">
+        <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
