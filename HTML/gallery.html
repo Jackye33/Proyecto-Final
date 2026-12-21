@@ -10,7 +10,7 @@
   <meta property="og:description" content="Freedom, community, and self-expression through sound.">
   <meta property="og:image" content="assets/img/og-cover.jpg">
   
-  <link rel="icon" href="../ASSETS/" type="image/x-icon">
+  <link rel="icon" href="../ASSETS/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../ASSETS/monomaniac.woff2/MonomaniacOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../ASSETS/inter.woff2/Inter28pt-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../global.css">
@@ -21,7 +21,7 @@
 <body>
 
   <header class="header">
-    <a href="../HTML/index.html" class="header__logo">RAW<br>ZINE</a>
+    <a href="../index.html" class="header__logo">RAW<br>ZINE</a>
 
     <nav class="header__nav">
       <ul class="nav__list">
@@ -46,10 +46,10 @@
         <li><a href="../HTML/aboutUs.html" class="nav-overlay__link">About Us</a></li>
       </ul>
     </nav>
-  </div>
 </header>
 
 <main class="main-gallery">
+  <h1 class="sr-only">RAW ZINE gallery</h1>
   <section class="carousel-3d">
     <div class="carousel-3d__stage">
       
@@ -57,15 +57,15 @@
         <img src="../IMAGES/hero-renaissancia.webp" alt="2000's The New Renaissance" class="carousel-3d__img">
         <div class="carousel-3d__caption">
           <span class="carousel-3d__tag">Culture</span>
-          <h3 class="carousel-3d__title">2000's The New Renaissance</h3>
+          <h2 class="carousel-3d__title">2000's The New Renaissance</h2>
         </div>
       </a>
 
       <a href="#slide-2" class="carousel-3d__item">
-        <img src="../IMAGES/graff.webp" alt="Graffiti" class="carousel-3d__img">
+        <img src="../IMAGES/graff.webp" alt="Street Art Graffiti" class="carousel-3d__img">
         <div class="carousel-3d__caption">
           <span class="carousel-3d__tag">Art & Painting</span>
-          <h3 class="carousel-3d__title">Why you don't pay to see Graffiti?</h3>
+          <h2 class="carousel-3d__title">Why you don't pay to see Graffiti?</h2>
         </div>
       </a>
 
@@ -73,7 +73,7 @@
         <img src="../IMAGES/kc.webp" alt="Kurt Cobain" class="carousel-3d__img">
         <div class="carousel-3d__caption">
           <span class="carousel-3d__tag">Music</span>
-          <h3 class="carousel-3d__title">Kurt Cobain: extravagant artist</h3>
+          <h2 class="carousel-3d__title">Kurt Cobain: extravagant artist</h2>
         </div>
       </a>
 
@@ -81,7 +81,7 @@
         <img src="../IMAGES/israel.webp" alt="Israeli elections" class="carousel-3d__img">
         <div class="carousel-3d__caption">
           <span class="carousel-3d__tag">Politics</span>
-          <h3 class="carousel-3d__title">Israeli elections: candidate parties</h3>
+          <h2 class="carousel-3d__title">Israeli elections: candidate parties</h2>
         </div>
       </a>
 
@@ -89,7 +89,7 @@
         <img src="../IMAGES/pedro.webp" alt="Pedro Sanchez" class="carousel-3d__img">
         <div class="carousel-3d__caption">
           <span class="carousel-3d__tag">Politics</span>
-          <h3 class="carousel-3d__title">Pedro Sanchez: the president</h3>
+          <h2 class="carousel-3d__title">Pedro Sanchez: the president</h2>
         </div>
       </a>
 
@@ -97,14 +97,14 @@
         <img src="../IMAGES/bfp.yellow.jpg.webp" alt="Underground Zine" class="carousel-3d__img">
         <div class="carousel-3d__caption">
           <span class="carousel-3d__tag">Design</span>
-          <h3 class="carousel-3d__title">The Rise of Underground Zines</h3>
+          <h2 class="carousel-3d__title">The Rise of Underground Zines</h2>
         </div>
       </a>
 
     </div>
   </section>
 
-  <div id="slide-1" class="lightbox">
+  <div id="slide-1" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="slide-1-title">
     <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
     <article class="lightbox__content">
       <img src="../IMAGES/hero-renaissancia.webp" alt="2000's The New Renaissance" class="lightbox__img">
@@ -119,7 +119,7 @@
     </article>
   </div>
 
-  <div id="slide-2" class="lightbox">
+  <div id="slide-2" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="slide-2-title">
     <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
     <article class="lightbox__content">
       <img src="../IMAGES/graff.webp" alt="Graffiti" class="lightbox__img">
@@ -133,7 +133,7 @@
     </article>
   </div>
 
-  <div id="slide-3" class="lightbox">
+  <div id="slide-3" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="slide-3-title">
     <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
     <article class="lightbox__content">
       <img src="../IMAGES/kc.webp" alt="Kurt Cobain" class="lightbox__img">
@@ -147,7 +147,7 @@
     </article>
   </div>
 
-  <div id="slide-4" class="lightbox">
+  <div id="slide-4" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="slide-4-title">
     <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
     <article class="lightbox__content">
       <img src="../IMAGES/israel.webp" alt="Israeli's Elections" class="lightbox__img">
@@ -162,7 +162,7 @@
     </article>
   </div>
 
-  <div id="slide-5" class="lightbox">
+  <div id="slide-5" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="slide-5-title">
     <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
     <article class="lightbox__content">
       <img src="../IMAGES/pedro.webp" alt="Pedro Sanchez" class="lightbox__img">
@@ -177,7 +177,7 @@
     </article>
   </div>
 
-  <div id="slide-6" class="lightbox">
+  <div id="slide-6" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="slide-6-title">
     <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
     <article class="lightbox__content">
       <img src="../IMAGES/bfp.yellow.jpg.webp" alt="Graffiti" class="lightbox__img">
@@ -220,7 +220,7 @@
     <div class="footer__col">
       <h2 class="footer__title">Informazioni</h2>
       <ul class="footer__list">
-        <li><a href="..//HTML/aboutUs.html">Who are we?</a></li>
+        <li><a href="../HTML/aboutUs.html">Who are we?</a></li>
         <li><a href="#">FAQ</a></li>
         <li><a href="#">Terms and Conditions</a></li>
       </ul>
