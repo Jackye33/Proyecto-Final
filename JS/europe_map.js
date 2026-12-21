@@ -7,6 +7,8 @@ document.addEventListener("DOMContentLoaded", () => {
   if (
     !mapSection ||
     !countriesLayer ||
+    !linksLayer ||
+    !pinsLayer ||
     typeof d3 === "undefined" ||
     typeof topojson === "undefined"
   ) {
@@ -133,15 +135,19 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   };
 
-  const observer = new IntersectionObserver(
-    (entries, obs) => {
-      if (entries[0].isIntersecting) {
-        obs.disconnect();
-        initEuropeMap();
-      }
-    },
-    { rootMargin: "0px", threshold: 0.1 }
-  );
+  if (typeof IntersectionObserver === "undefined") {
+    initEuropeMap();
+  } else {
+    const observer = new IntersectionObserver(
+      (entries, obs) => {
+        if (entries[0]?.isIntersecting) {
+          obs.disconnect();
+          initEuropeMap();
+        }
+      },
+      { rootMargin: "0px", threshold: 0.1 }
+    );
 
-  observer.observe(mapSection);
+    observer.observe(mapSection);
+  }
 });
