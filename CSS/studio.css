@@ -18,10 +18,10 @@
 
 .hero-banner__title {
   font-family: "Monomaniac One", sans-serif;
-  font-size: clamp(3.5rem, 9vw, 6.5rem);
+  font-size: clamp(2.75rem, 12vw, 6.5rem);
   color: #d4ff00;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.04em;
   margin: 0;
   text-align: center;
 
@@ -39,7 +39,7 @@
 .marquee {
   width: 100%;
   overflow: hidden;
-  background-color: #d4ff00;
+  background-color:#d4ff00;
   border-top: 1px solid #000000;
   border-bottom: 1px solid #000000;
   margin-top: 1rem;
@@ -157,16 +157,18 @@
 }
 
 .article-card--featured {
-  height: 100%;
+  min-height: 100%;
 }
 
 .article-card--featured .article-card__media {
+  aspect-ratio: 16 / 10;
   min-height: 22rem;
   flex: 1;
 }
 
 .article-card--medium .article-card__media {
-  height: 12rem;
+  aspect-ratio: 16 / 10;
+  min-height: 12rem;
 }
 
 .article-card--medium .article-card__title {
@@ -174,7 +176,8 @@
 }
 
 .article-card--small .article-card__media {
-  height: 6.25rem;
+  aspect-ratio: 16 / 10;
+  min-height: 6.25rem;
 }
 
 .article-card--small .article-card__title {
@@ -206,14 +209,13 @@
       0 0 60px rgba(212, 255, 0, 0.5);
   }
   50% {
-    opacity: 0.15; /* Dissolvenza morbida senza sparire del tutto (metti 0 se vuoi che sparisca completamente) */
+    opacity: 0.15; 
     text-shadow:
       0 0 2px #d4ff00,
       0 0 8px rgba(212, 255, 0, 0.3);
   }
 }
 
-  /* Tablet e Desktop: mostriamo tutti gli span per il loop 3 + 3 */
 @media (min-width: 768px) {
     .marquee__text--desktop {
       display: inline-block;
@@ -224,11 +226,11 @@
   .studio-grid__bottom-row {
     grid-template-columns: 1fr 1fr;
   }
+}
   
 @media (min-width: 992px) {
   .studio-grid {
     grid-template-columns: 1.2fr 1fr;
     align-items: start;
   }
-}
 }
