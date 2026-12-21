@@ -163,15 +163,6 @@ body.no-scroll {
   color: #ffffff;
   transform: scale(1.15);
 }
-.lightbox__content {
-  position: relative;
-  width: 100%;
-  max-width: 680px;
-  margin: auto;
-  background-color: #262626;
-  border: 2px solid #d4ff00;
-  color: #ffffff;
-}
 .lightbox__img {
   display: block;
   width: 100%;
@@ -204,15 +195,6 @@ body.no-scroll {
   line-height: 1.5;
   color: #ffffff;
   margin: 0;
-}
-
-@keyframes spin-3d {
-  from {
-    transform: rotateY(0deg);
-  }
-  to {
-    transform: rotateY(-360deg);
-  }
 }
 
 @media (max-width: 600px) {
