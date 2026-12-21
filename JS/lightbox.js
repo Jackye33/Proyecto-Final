@@ -2,48 +2,69 @@ document.addEventListener('DOMContentLoaded', () => {
   const lightboxes = document.querySelectorAll('.lightbox');
   if (lightboxes.length === 0) return;
 
-  // Función para abrir un lightbox específico
-  function openLightbox(lightbox) {
-    // Cierra cualquier otro lightbox abierto
-    lightboxes.forEach((lb) => {
-      lb.classList.remove('open');
-    });
+  let activeTrigger = null;
+  let previousBodyOverflow = '';
 
+  function openLightbox(lightbox, trigger) {
+    closeAllLightboxes(false);
+
+    activeTrigger = trigger;
     lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
     document.body.classList.add('no-scroll');
+
+    trigger?.setAttribute('aria-expanded', 'true');
+
+    const closeButton = lightbox.querySelector('.lightbox__close');
+    closeButton?.focus();
   }
 
-  // Función para cerrar todos los lightboxes
-  function closeAllLightboxes() {
-    lightboxes.forEach((lb) => {
-      lb.classList.remove('open');
+  function closeAllLightboxes(returnFocus = true) {
+    lightboxes.forEach((lightbox) => {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
     });
+
     document.body.classList.remove('no-scroll');
-  }
 
-  // 1. Intercepta todos los enlaces que apuntan al id de un lightbox (ej. href="#articulo-1")
-  lightboxes.forEach((lightbox) => {
-    const id = lightbox.id;
-    if (!id) return;
-
-    const triggers = document.querySelectorAll(`a[href="#${id}"]`);
-    triggers.forEach((trigger) => {
-      trigger.addEventListener('click', (event) => {
-        event.preventDefault(); // Evita que la URL cambie y que la página dé un salto
-        openLightbox(lightbox);
-      });
+    document.querySelectorAll(
+      '[aria-controls][aria-haspopup="dialog"]'
+    ).forEach((trigger) => {
+      trigger.setAttribute('aria-expanded', 'false');
     });
 
-    // 2. Cierre haciendo clic en el botón X
-    const closeBtn = lightbox.querySelector('.lightbox__close');
-    if (closeBtn) {
-      closeBtn.addEventListener('click', (event) => {
+    if (returnFocus) {
+      activeTrigger?.focus();
+    }
+
+    activeTrigger = null;
+  }
+
+  lightboxes.forEach((lightbox) => {
+    lightbox.setAttribute('aria-hidden', 'true');
+
+    if (!lightbox.id) return;
+
+    const trigger = document.querySelector(
+      `a[href="#${CSS.escape(lightbox.id)}"]`
+    );
+
+    if (trigger) {
+      trigger.setAttribute('aria-haspopup', 'dialog');
+      trigger.setAttribute('aria-controls', lightbox.id);
+      trigger.setAttribute('aria-expanded', 'false');
+
+      trigger.addEventListener('click', (event) => {
         event.preventDefault();
-        closeAllLightboxes();
+        openLightbox(lightbox, trigger);
       });
     }
 
-    // 3. Cierre haciendo clic en el fondo negro fuera del recuadro del artículo
+    lightbox.querySelector('.lightbox__close')?.addEventListener(
+      'click',
+      () => closeAllLightboxes()
+    );
+
     lightbox.addEventListener('click', (event) => {
       if (event.target === lightbox) {
         closeAllLightboxes();
@@ -51,13 +72,41 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 4. Cierre pulsando la tecla ESC
   document.addEventListener('keydown', (event) => {
+    const openLightbox = document.querySelector('.lightbox.open');
+    if (!openLightbox) return;
+
     if (event.key === 'Escape') {
-      const hasOpenLightbox = document.querySelector('.lightbox.open');
-      if (hasOpenLightbox) {
-        closeAllLightboxes();
-      }
+      event.preventDefault();
+      closeAllLightboxes();
+      return;
+    }
+
+    if (event.key !== 'Tab') return;
+
+    const focusableElements = openLightbox.querySelectorAll(
+      'button, a[href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+    );
+
+    const focusable = [...focusableElements].filter(
+      (element) => !element.hasAttribute('disabled')
+        && element.offsetParent !== null
+    );
+
+    if (focusable.length === 0) {
+      event.preventDefault();
+      return;
+    }
+
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventEvent();
+      first.focus();
     }
   });
 });
