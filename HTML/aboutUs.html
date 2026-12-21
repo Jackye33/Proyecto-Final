@@ -17,10 +17,10 @@
   <link rel="stylesheet" href="../CSS/aboutUs.css">
   <script defer src="../JS/hamburger_menu.js"></script>
   <script defer src="../JS/lightbox.js"></script>
-  <script defer src="../JS/europe_map.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/d3-array@3"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/d3-geo@3"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  <script defer src="../JS/europe_map.js"></script>
 </head>
 <body>
 
@@ -50,7 +50,6 @@
         <li><a href="../HTML/aboutUs.html" class="nav-overlay__link">About Us</a></li>
       </ul>
     </nav>
-  </div>
 </header>
 
 <main class="main-content main-content--about">
@@ -119,37 +118,39 @@
   </div>
 </section>
 
-<div id="value-1" class="lightbox">
+<div id="value-1" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="value-1-title">
   <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
   <article class="lightbox__content">
     <div class="lightbox__info">
-      <h2 class="lightbox__title">SELECTED NETWORK</h2>
+      <h2 id="value-1-title" class="lightbox__title">SELECTED NETWORK</h2>
       <p class="lightbox__text">
         RAW ZINE thrives on a carefully curated international network of independent artists, writers, photographers, and underground collectives. 
         Rather than relying on mainstream circuits, we connect emerging voices and grassroots spaces across borders to foster genuine creative exchange and cross-disciplinary collaboration.
         By uniting creators who share a commitment to authenticity and radical expression, this collective ecosystem allows raw, unfiltered stories to travel and resonate globally while staying true to their local roots.
+      </p>
     </div>
   </article>
 </div>
 
-<div id="value-2" class="lightbox">
+<div id="value-2" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="value-2-title">
   <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
   <article class="lightbox__content">
     <div class="lightbox__info">
-      <h2 class="lightbox__title">RESEARCH</h2>
+      <h2 id="value-2-title" class="lightbox__title">RESEARCH</h2>
       <p class="lightbox__text">
         At RAW ZINE, research is the backbone of every story, transforming raw curiosity into rigorous cultural journalism and critical inquiry. 
         We look beyond fleeting headlines and algorithmic trends to dig through forgotten archives, independent publications, and grassroots movements.
          By combining historical context with direct field observation, we ensure that every essay, interview, and visual project offers genuine depth, verifiable accuracy, and a fresh perspective on underground culture.
+      </p>
     </div>
   </article>
 </div>
 
-<div id="value-3" class="lightbox">
+<div id="value-3" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="value-3-title">
   <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
   <article class="lightbox__content">
     <div class="lightbox__info">
-      <h2 class="lightbox__title">AUTO PRODUCTION</h2>
+      <h2 id="value-3-title" class="lightbox__title">AUTO PRODUCTION</h2>
       <p class="lightbox__text">
         Rooted in a genuine DIY ethos, RAW ZINE embraces self-production as an essential act of creative autonomy and editorial freedom.
          By independently managing every stage of creation—from writing, photography, and layout design to printing and distribution—we remain completely free from commercial pressures and corporate gatekeepers. 
@@ -159,11 +160,11 @@
   </article>
 </div>
 
-<div id="value-4" class="lightbox">
+<div id="value-4" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="value-4-title">
   <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
   <article class="lightbox__content">
     <div class="lightbox__info">
-      <h2 class="lightbox__title">AGAINST DISCRIMINATION</h2>
+      <h2 id="value-4-title" class="lightbox__title">AGAINST DISCRIMINATION</h2>
       <p class="lightbox__text">
         RAW ZINE stands firmly against all forms of discrimination, prejudice, and social exclusion, cultivating an editorial space rooted in mutual respect and radical inclusivity. 
         We actively amplify underrepresented voices across lines of race, gender, sexual orientation, class, and background, rejecting any narrative or practice that undermines human dignity. 
@@ -173,11 +174,11 @@
   </article>
 </div>
 
-<div id="value-5" class="lightbox">
+<div id="value-5" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="value-5-title">
   <button type="button" class="lightbox__close" aria-label="Close article">&times;</button>
   <article class="lightbox__content">
     <div class="lightbox__info">
-      <h2 class="lightbox__title">CULTURAL PURPOSES</h2>
+      <h2 id="value-5-title" class="lightbox__title">CULTURAL PURPOSES</h2>
       <p class="lightbox__text">
         At RAW ZINE, creativity is driven by artistic inquiry, critical dialogue, and social impact rather than commercial profit. 
         We treat independent publishing as a living archive and an open laboratory for cultural experimentation, bridging underground scenes with broader contemporary debates. 
@@ -213,14 +214,14 @@
       <div class="about-grid__sidebar">
         <div class="ethics-blocks">
           <article class="info-box">
-            <h2 class="info-box__title">ROOTS</h2>
+            <h2 id="value-1-title" class="info-box__title">ROOTS</h2>
             <p class="info-box__text">
               RAW Zine emerged from years spent exploring overlooked stories, underground cultures, DIY communities, independent music scenes, self-managed spaces, and forms of expression that often exist beyond the attention of mainstream media. Its roots lie in a lived experience of discovering culture in small venues, photocopied publications, collective projects, forgotten archives, and conversations carried out far from commercial and institutional visibility. RAW Zine was created to document, preserve, and amplify these hidden cultural landscapes, recognizing their value as spaces of creativity, resistance, and authentic human connection.
             </p>
           </article>
 
           <article class="info-box">
-            <h2 class="info-box__title">ETHICS</h2>
+            <h2 id="value-2-title" class="info-box__title">ETHICS</h2>
             <p class="info-box__text">
               RAW Zine is guided by an ethical commitment to inclusivity, mutual respect, and collective participation. The magazine rejects all forms of discrimination, prejudice, and exclusion, promoting a cultural environment where every individual can contribute regardless of background, identity, origin, belief, gender, or orientation. Built upon principles of self-management and self-production, RAW Zine remains independent in both its editorial vision and its methods of creation. We believe that culture should be accessible, collaborative, and free from barriers, sustained by solidarity, critical thinking, and a shared responsibility toward truth, dignity, and social equality.
             </p>
@@ -298,7 +299,7 @@
 </section>
 
 <article class="info-box">
-    <h2 class="info-box__title">PRODUCTION AND COLLABORATIONS</h2>
+    <h2 id="value-1-title" class="info-box__title">PRODUCTION AND COLLABORATIONS</h2>
       <p class="info-box__text">
         RAW ZINE has his roots based in Italy, specially in Bologna, the heart of the project where the magazine is printed and shipped.
         During those years we managed to collaborate with artists,workers and entrepreneurs from all around Europe.
